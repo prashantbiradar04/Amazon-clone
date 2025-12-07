@@ -40,7 +40,7 @@ Use this stack to run or re-create the same experience locally:
 ```
 
 
-
+© 2025 Prashant Biradar
 
 
 
